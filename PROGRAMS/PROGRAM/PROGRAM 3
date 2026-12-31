@@ -1,0 +1,18 @@
+monkey = "door"
+box = "window"
+banana = "center"
+
+print("Monkey is at:", monkey)
+print("Box is at:", box)
+
+print("Monkey moves to the box")
+monkey = box
+
+print("Monkey pushes the box to the center")
+box = banana
+monkey = banana
+
+print("Monkey climbs the box")
+print("Monkey grabs the banana")
+
+print("Monkey gets the banana successfully!")
